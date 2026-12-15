@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-15T05:10:00Z",
+  "_captured_run_id": "r_8cc58c113d644f43afd1c559e3d7bbc7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "the date is 20090728 for EXC",
+    "/wrds/nyse/taq_msec2009/m200907"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

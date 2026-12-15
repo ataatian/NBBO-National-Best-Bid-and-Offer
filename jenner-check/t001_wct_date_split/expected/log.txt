@@ -1,0 +1,29 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          %let YYYYMMDD=20090728;
+4          %let MYTICKER=EXC;
+5          %put the date is &YYYYMMDD for &MYTICKER;
+6
+7          data _null_;
+8
+9          	A=input(&YYYYMMDD ,12.);
+10         	B= divide(A-mod(A,100),100);   /*200907*/
+11         	C= divide(B-mod(B,100),100);   /*2009*/
+12         	BB = put(B, 6. -L);
+13         	call symput('a1',BB);
+14         	CC = put(C, 4. -L);
+15         	call symput('a2',CC);
+16
+17         run;
+the date is 20090728 for EXC
+NOTE: Numeric values have been converted to character values at the places given by: (Line):(Column).
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+18
+19         %put /wrds/nyse/taq_msec&a2./m&a1;
+/wrds/nyse/taq_msec2009/m200907

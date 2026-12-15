@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_wct_date_split",
+  "source_file": "myCode.sas",
+  "source_blob_sha": "9c2a283945ebc4a8ceadb532449995cbaf482567",
+  "source_commit": "b865f9be8d55201fc11988dbc9d2a6386b491a83",
+  "notes": "Date-splitting DATA _null_ step from the WCTdownload macro, run with the macro parameters set via %let (no WRDS connection); script body unchanged."
+}
